@@ -1,0 +1,19 @@
+# Game files and built mod files must never be committed
+*.rpf
+*.ttpf
+*.zcd
+*.zft
+*.dgtex
+*.exe
+*.zip
+
+# Build output
+*.asi
+*.dll
+*.pdb
+*.lib
+__pycache__/
+
+# Installer logs contain folder paths
+journal.txt
+vise.log
