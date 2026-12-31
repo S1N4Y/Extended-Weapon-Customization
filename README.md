@@ -46,14 +46,15 @@ Buy the "None" stock once for your AK at the gun shop. After that, remove or att
 
 ## Install
 
-This repository only holds the source code. The ready-to-use installer is a separate download, on the mod page.
+1. Download `EWC_0.9_beta.zip` from the [latest release](../../releases/latest). Do not use the green **Code** button: it only gives the source code.
+2. Extract the **whole** folder. Do not start the installer from inside the zip.
+3. Close the game and your launcher.
+4. Double-click `Installer.cmd`.
+5. Check the launcher and the game folder. Use **Browse** if one is missing.
+6. When every line is green, click **Install**. It takes 2 to 10 minutes.
+7. Start the game. The magazines are on sale at the gun shop.
 
-1. Extract the **whole** folder. Do not start the installer from inside the zip.
-2. Close the game and your launcher.
-3. Double-click `Installer.cmd`.
-4. Check the launcher and the game folder. Use **Browse** if one is missing.
-5. When every line is green, click **Install**. It takes 2 to 10 minutes.
-6. Start the game. The magazines are on sale at the gun shop.
+![The installer window](docs/images/installer.png)
 
 The window opens in English, or in French on a French Windows. A button at the top right switches between the two.
 
@@ -73,6 +74,7 @@ It never changes the game folder and never connects to the Internet. If somethin
 - **Heathen, reloading a partly used magazine:** the magazine is about 15 cm off during the animation. Fixing it would make it touch the character's right forearm.
 - **AdB FRA, 100 double drum:** with the weapon on the left side, the magazine comes very close to Jason's body (about 2 cm, calculated).
 - `vise.log` messages from the mod are in French.
+- The installer shows "VISE ? is installed" when it cannot read the VISE version. In that case, check yourself that you have 0.9.10 or newer.
 - **Little tested so far:** installing, updating and uninstalling were checked in game on a single PC. Reports are welcome.
 
 ## Report a problem

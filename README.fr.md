@@ -46,14 +46,15 @@ Achète une fois la crosse « Sans » pour ton AK chez l'armurier. Ensuite, reti
 
 ## Installer
 
-Ici, il n'y a que le code source. L'installateur prêt à l'emploi se télécharge à part, sur la page du mod.
+1. Télécharge `EWC_0.9_beta.zip` dans la [dernière version](../../releases/latest). N'utilise pas le bouton vert **Code** : il ne donne que le code source.
+2. Dézippe **tout** le dossier. Ne lance pas l'installateur depuis l'intérieur du zip.
+3. Ferme le jeu et ton launcher.
+4. Double-clique sur `Installer.cmd`.
+5. Vérifie le launcher et le dossier du jeu. S'il en manque un, clique sur **Parcourir**.
+6. Quand toutes les lignes sont vertes, clique sur **Installer**. Il faut 2 à 10 minutes.
+7. Lance le jeu. Les chargeurs sont en vente chez l'armurier.
 
-1. Dézippe **tout** le dossier. Ne lance pas l'installateur depuis l'intérieur du zip.
-2. Ferme le jeu et ton launcher.
-3. Double-clique sur `Installer.cmd`.
-4. Vérifie le launcher et le dossier du jeu. S'il en manque un, clique sur **Parcourir**.
-5. Quand toutes les lignes sont vertes, clique sur **Installer**. Il faut 2 à 10 minutes.
-6. Lance le jeu. Les chargeurs sont en vente chez l'armurier.
+![La fenêtre de l'installateur](docs/images/installer.png)
 
 La fenêtre s'ouvre en anglais, ou en français sur un Windows français. Un bouton en haut à droite change la langue.
 
@@ -73,6 +74,7 @@ Il ne change jamais le dossier du jeu et ne se connecte pas à Internet. Si quel
 - **Heathen, rechargement d'un chargeur entamé :** le chargeur est décalé d'environ 15 cm pendant le geste. Le corriger lui ferait toucher l'avant-bras droit du personnage.
 - **AdB FRA, double tambour 100 :** arme à gauche, le chargeur passe très près du corps de Jason (environ 2 cm, calculé).
 - Les messages du mod dans `vise.log` sont en français.
+- L'installateur affiche « VISE ? est installé » quand il n'arrive pas à lire la version de VISE. Dans ce cas, vérifie toi-même que tu as la 0.9.10 ou plus récente.
 - **Encore peu testé :** l'installation, la mise à jour et la désinstallation ont été vérifiées en jeu sur un seul PC. Les retours sont bienvenus.
 
 ## Signaler un problème

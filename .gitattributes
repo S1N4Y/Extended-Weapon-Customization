@@ -1,3 +1,6 @@
 * text=auto
 *.png binary
 *.jpg binary
+
+# Third-party file, not counted in the language bar
+installer/compressor/bc7enc.* linguist-vendored
